@@ -1,0 +1,15 @@
+# bizkit
+
+> Business-trend crawler CLI: EDGAR M&A signals, idea taxonomy reports. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [bizkit](https://docs.rs/bizkit): v0.1.3, Business-trend crawler CLI: EDGAR M&A signals, idea taxonomy reports
+- [bizkit-core](https://docs.rs/bizkit-core): v0.1.3, EDGAR filing signals, idea taxonomy, and sector trend scoring for bizkit
+
+## Docs
+
+- [bizkit site](https://bizkit.wyattau.com/)
+- [Source](https://github.com/WyattAu/bizkit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
