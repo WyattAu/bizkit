@@ -1,4 +1,4 @@
-# Loop handoff — iteration 1 stopped at wall-clock limit (180 min)
+# Loop handoff; iteration 1 stopped at wall-clock limit (180 min)
 
 Goal of the iteration: bizkit reports true insert counts (measurement
 honesty). Full spec in `.loop/plan.md` (same directory). Nothing was
@@ -12,7 +12,7 @@ implemented; the loop spent its budget on research and planning only.
   hit; rusqlite `execute` returns 1 for BOTH insert and conflict-update,
   so the return value is hits-processed. `filings.doc` is the PRIMARY
   KEY; the DO UPDATE touches only `score` and `last_seen`, so `query`
-  and `first_seen` are first-seen-wins (already correct — the fix must
+  and `first_seen` are first-seen-wins (already correct; the fix must
   preserve this). Both callers identified: `crawl` and `watch` in
   `crates/bizkit/src/main.rs`.
 - **Live evidence (from the production store, bizkit.db):**
@@ -33,10 +33,10 @@ implemented; the loop spent its budget on research and planning only.
 
 ## Artifacts
 
-- `.loop/plan.md` — full spec, acceptance criteria per phase, house
+- `.loop/plan.md`; full spec, acceptance criteria per phase, house
   rules mapping (no em-dashes, cargo validation ladder, commit+push on
   visible tree).
-- `.loop/handoff.md` — this file.
+- `.loop/handoff.md`; this file.
 - Commits: NONE this iteration (loop stopped pre-implementation). Last
   commit on main remains `v0.1.3` / "watch: curated daily M&A pass..."
   (published to crates.io as bizkit-core 0.1.3 + bizkit 0.1.3).
@@ -74,7 +74,7 @@ implemented; the loop spent its budget on research and planning only.
 5. Commit (no em-dashes), push origin main immediately, then bump,
    tag, and publish bizkit-core + bizkit.
 6. After shipping: the waves repo (WyattAu/waves, 2026-W44/README.md)
-   quotes the Oct 29 "300 new" number — correct it to the honest 146
+   quotes the Oct 29 "300 new" number; correct it to the honest 146
    with a new citing file, per the waves write-once policy.
 
 ## Adjacent state a future session should know (not this loop's scope)
