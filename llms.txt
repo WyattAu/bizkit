@@ -1,0 +1,7 @@
+# bizkit
+
+> **What this is**: Rust workspace (`crates/`), specified by `REQUIREMENTS.md` (measurement tier MS-1, audit 2026-12-09 wave 2).
+
+- [Cargo.toml](Cargo.toml)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [crates](crates/)
